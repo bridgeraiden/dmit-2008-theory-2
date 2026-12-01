@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Aiden Bridger, Front-End Developer",
+    "description": "Edmonton based developer showcasing web development projects, front-end skills, and creative work combining design, technology, and marketing.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,85 +11,60 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
+    "personName": "Aiden Bridger",
     "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
-    "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
-    ]
+    "worksFor": "Maple Tech Consulting Inc.",
+    "location": "Edmonton, Alberta",
+    "countryCode": "CAD",
+    "nationality": "Canadian, UK",
+    "publisherName": "Aiden Bridger",
+    "sameAs": "https://www.linkedin.com/in/aiden-bridger-a98b891a1/"
   },
   "intro": {
-    "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "welcomeLabel": "Welcome",
+    "name": "Aiden Bridger",
+    "summary": "a web developer with a creative mindset, a background in marketing, and a passion for building engaging digital experiences.",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/bridgeraiden"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/aiden-bridger-a98b891a1/"
       }
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "images/aiden-bridger-image.png",
+      "alt": "A vacation photo of Aiden Bridger"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
-    "tools": [
-      "JavaScript",
-      "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
-    ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "intro": "Hi, I am Aiden Bridger, recent graduate and front-end developer from Edmonton, Alberta.",
+    "toolsIntro": "Skills:",
+    "tools": ["Front-End Languages", "Marketing & SEO", "Modern Front-End Development Practices", "React Fundamentals", "Component-Based Development", "Technical Decision-making & Problem Solving"],
+    "passion": "I combine creative thinking, techinical development and a background in marketing to turn complex problems into meaning digital experiences.",
+    "approach": "I enjoy the process of taking an idea and figuring out how to bring it to life. Whether it's working through a technical challenge, or understanding the needs of the client and their users. I like creating solutions that make sense both functionally and visually."
   },
   "contacts": {
-    "title": "Let's start working together!",
+    "title": "Lets Get In Touch!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "bridger.aiden@gmail.com",
+    "location": "Edmonton, Alberta",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/aiden-bridger-a98b891a1/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://github.com/bridgeraiden"
       }
     ]
   },
