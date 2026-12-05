@@ -1,4 +1,4 @@
-import about from "src/data/profile.json";
+import about from "../../data/profile.json";
 export default function aboutHandler(req, res) {
   res.status(200).json({
     title: about.title,

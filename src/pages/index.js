@@ -12,7 +12,7 @@ import { getWeatherForProfile } from "@/lib/weather";
 // import Globe from "../components/Globe";
 
 export async function getServerSideProps() {
-  const weather = await get WeatherForProfile(
+  const weather = await getWeatherForProfile(
     profileData,
     process.env.OPENWEATHER_API_KEY
   );
