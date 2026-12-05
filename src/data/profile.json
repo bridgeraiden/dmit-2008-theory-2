@@ -39,7 +39,7 @@
       }
     ],
     "image": {
-      "src": "images/aiden-bridger-image.png",
+      "src": "/images/aiden-bridger-image.png",
       "alt": "A vacation photo of Aiden Bridger"
     }
   },
